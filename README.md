@@ -208,16 +208,3 @@ git branch -M main
 git remote add origin https://github.com/kullanici-adi/depo-adi.git
 git push -u origin main
 ```
-
-## Sunumda Anlatilacak Kisa Akis
-
-1. Problem: Turkce tweetlerden duygu tanima.
-2. Veri seti: Hugging Face uzerindeki Turkce tweet duygu veri seti.
-3. On isleme: URL, kullanici adi, sembol, tekrar ve bos kayit temizligi.
-4. Aykiri deger analizi: tweet uzunluklari IQR yontemiyle incelendi.
-5. Ozellik cikarimi: kelime TF-IDF ve karakter n-gram TF-IDF.
-6. Ozellik secimi: ki-kare, ANOVA F testi, model tabanli secim.
-7. Modelleme: lojistik regresyon, naive bayes, lineer SVM.
-8. Degerlendirme: egitim, dogrulama ve test metrikleri.
-9. Hata analizi: yanlis tahminler ve model aciklamasi incelendi.
-10. Canliya alma: Streamlit arayuzu ile tahmin yapildi.
