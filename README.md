@@ -92,7 +92,7 @@ makine_ogrenme_proje/
 Projeyi bilgisayara indirdikten sonra terminali proje klasorunde acin.
 
 ```powershell
-cd C:\Users\yalim\Desktop\makine_ogrenme_proje
+cd makine_ogrenme_proje
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
@@ -145,7 +145,7 @@ python -m src.egit
 Farkli bir veri dosyasi kullanmak icin:
 
 ```powershell
-python -m src.egit --veri "C:\veri\dosya.csv"
+python -m src.egit --veri "veri/dosya.csv"
 ```
 
 Egitim sonunda en iyi model dogrulama F1 skoruna gore secilir ve su dosyaya kaydedilir:
